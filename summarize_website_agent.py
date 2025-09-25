@@ -57,9 +57,4 @@ def summarize(url):
     )
     return response.choices[0].message.content
 
-def display_summary(url):
-    summary = summarize(url)
-    display(Markdown(summary))
-
-
 print(summarize("https://edwarddonner.com"))
